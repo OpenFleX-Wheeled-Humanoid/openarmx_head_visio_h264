@@ -1,0 +1,11 @@
+# RealSense serial numbers used by this package's launch files.
+# The OpenFlex deployment center (相机配置) overwrites these values from
+# ~/.openflex/cameras_config.yaml and then rebuilds the workspace, because the
+# installed share/ copy is what the launch files read.
+cameras:
+  head:
+    serial_no: '263522077635'
+  left_wrist:
+    serial_no: '261122270561'
+  right_wrist:
+    serial_no: '261922271186'
